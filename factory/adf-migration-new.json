@@ -1,0 +1,16 @@
+{
+	"name": "adf-migration-new",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a9c37eac-c309-4b5a-87b5-77b4a95ef891",
+		"tenantId": "159ea36b-5694-4f08-8c76-fcd20e846ee4"
+	}
+}
